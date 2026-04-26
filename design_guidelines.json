@@ -1,0 +1,155 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "design_philosophy": "Emotion First, Fusion over Imitation. The UI acts as a stark, high-contrast, technical canvas. It merges the sterile precision of an enterprise SaaS dashboard with the bold, emotional typography of an editorial publication. The AI is positioned as a highly competent, elite operator.",
+  "colors": {
+    "background": {
+      "default": "#FFFFFF",
+      "muted": "#F8F9FA",
+      "overlay": "rgba(0, 0, 0, 0.4)"
+    },
+    "text": {
+      "primary": "#0A0A0A",
+      "secondary": "#4B5563",
+      "inverse": "#FFFFFF",
+      "brand": "#002FA7"
+    },
+    "brand": {
+      "primary": "#002FA7",
+      "primary_hover": "#002175",
+      "primary_active": "#001859"
+    },
+    "status": {
+      "success": "#10B981",
+      "success_bg": "#D1FAE5",
+      "warning": "#F59E0B",
+      "warning_bg": "#FEF3C7",
+      "error": "#FF3B30",
+      "error_bg": "#FEECEB",
+      "info": "#002FA7",
+      "info_bg": "#E6EBF5"
+    },
+    "border": {
+      "default": "#E5E7EB",
+      "focus": "#002FA7"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "headings": "'Cabinet Grotesk', sans-serif",
+      "body": "'IBM Plex Sans', sans-serif",
+      "mono": "'JetBrains Mono', monospace"
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl font-black tracking-tighter leading-none",
+      "h2": "text-3xl sm:text-4xl font-bold tracking-tight leading-none",
+      "h3": "text-xl sm:text-2xl font-semibold tracking-tight",
+      "h4": "text-lg font-medium",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm",
+      "overline": "text-xs font-bold uppercase tracking-[0.2em]"
+    },
+    "rules": [
+      "Never use Inter for headings.",
+      "Headings over 32px must use tracking-tight or tracking-tighter.",
+      "Variable weights used to create high contrast (e.g., font-black for H1 vs font-light for subtext)."
+    ]
+  },
+  "spacing_and_layout": {
+    "scale": "Tailwind standard (p-1 to p-64)",
+    "philosophy": "Generous Spacing (2-3x normal) for Marketing; Dense, 'Control Room' for Dashboard.",
+    "marketing_grid": "Mode A: 'Tetris' Grid. Asymmetrical, gap-8 to gap-12, col-span mixing.",
+    "dashboard_grid": "Mode B: 'Control Room' Grid. Dense, gap-4 to gap-6, 1px borders, h-full matching.",
+    "rules": [
+      "Containers with borders must have internal padding (p-6 or p-8).",
+      "Max image height on mobile: 80vh."
+    ]
+  },
+  "surface_strategies": {
+    "marketing": {
+      "hero_widget": "Glassmorphism ('Crystal'): backdrop-blur-2xl bg-white/70, 1px inner border (border-white/40), deep ambient shadow.",
+      "cards": "The 'Tracing Beam': Moving gradient border effect for high-conversion items."
+    },
+    "dashboard": {
+      "cards": "Grid Borders ('Technical'): Flat backgrounds (bg-white), 1px subtle border (border-border), NO soft shadows. Sharp corners (rounded-none or max rounded-sm)."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#002FA7] text-white hover:bg-[#002175] rounded-none px-6 py-3 font-medium transition-colors",
+      "secondary": "bg-transparent text-[#0A0A0A] border border-[#0A0A0A] hover:bg-[#0A0A0A] hover:text-white rounded-none px-6 py-3 transition-colors",
+      "ghost": "hover:bg-[#F8F9FA] text-[#4B5563] hover:text-[#0A0A0A] transition-colors"
+    },
+    "inputs": {
+      "default": "border border-[#E5E7EB] rounded-none bg-white px-4 py-2 focus:ring-2 focus:ring-[#002FA7] focus:border-transparent outline-none transition-all",
+      "rules": "Always use Shadcn heavily customized (strip Vercel look, make borders sharp)."
+    },
+    "badges": {
+      "default": "px-2 py-1 text-xs font-bold uppercase tracking-wider rounded-none"
+    }
+  },
+  "animation": {
+    "libraries": ["framer-motion", "lucide-react"],
+    "rules": [
+      "Hover states must be explicit (e.g., hover:bg-[#002175] hover:text-white).",
+      "Micro-interactions on interactive elements.",
+      "Use 'react-fast-marquee' for a 'Kinetic Texture' marquee of keywords on the landing page."
+    ]
+  },
+  "media": {
+    "image_urls": {
+      "hero_background": {
+        "url": "https://images.unsplash.com/photo-1763929154494-a3d6eba05282?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMHdoaXRlJTIwYmx1ZSUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzc3MjIxOTYyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract blue and white shapes with motion blur. Use as landing page hero background with a bg-white/40 overlay to ensure text contrast."
+      },
+      "demo_widget_bg": {
+        "url": "https://images.unsplash.com/photo-1774360502057-a934d7d0ce60?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMHdoaXRlJTIwYmx1ZSUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzc3MjIxOTYyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Twisting abstract pattern. Use within the 'Try Demo' widget for a textured, high-end feel."
+      },
+      "avatar_1": {
+        "url": "https://images.pexels.com/photos/30004323/pexels-photo-30004323.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Professional female headshot. Use for Admin or User Avatar."
+      },
+      "avatar_2": {
+        "url": "https://images.pexels.com/photos/14589344/pexels-photo-14589344.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Professional male headshot. Use for Caller/Customer representation in transcripts."
+      }
+    },
+    "rules": [
+      "DO NOT use placeholder URLs (e.g., via.placeholder.com). ONLY use the URLs provided above.",
+      "Always apply text-shadow or a gradient overlay if text sits directly on an image."
+    ]
+  },
+  "instructions_to_main_agent": {
+    "general": [
+      "Install required fonts from Google Fonts: Cabinet Grotesk (via Fontshare or local face, fallback to 'Space Grotesk' if not available, or standard sans), IBM Plex Sans, JetBrains Mono.",
+      "Install lucide-react for all icons.",
+      "Use Shadcn components for complex logic but override their default rounded corners to `rounded-none` or `rounded-sm`.",
+      "Add `data-testid` to ALL interactive elements."
+    ],
+    "pages": {
+      "public_landing": {
+        "layout": "Pure HTML/Tailwind. Asymmetrical Bento Grid for features. Hero section must have 100vh height with abstract background and 'Crystal Glass' widget.",
+        "key_elements": "Massive H1, 'Call Now' CTA (+19069366171), 'Try Demo' widget (Microphone UI, pulsing animation)."
+      },
+      "public_booking": {
+        "layout": "Clean, centered form. Split layout: Left side abstract image (demo_widget_bg), Right side booking form.",
+        "key_elements": "Shadcn Form, Calendar for date selection, Select for time slots."
+      },
+      "admin_auth": {
+        "layout": "Stark white, minimalist login. 1px border around the main card. No soft shadows."
+      },
+      "admin_dashboard": {
+        "layout": "Sidebar navigation (1px right border). Topbar (1px bottom border). Main area bg-[#F8F9FA].",
+        "key_elements": "Stats cards (grid-cols-4), Recent Calls Table (Shadcn Table), Complaints Cards (Kanban style or List), Audio Player (minimalist visualizer)."
+      },
+      "admin_appointments": {
+        "layout": "Full width data table. Use status badges.",
+        "key_elements": "Filter by date/status."
+      },
+      "admin_settings": {
+        "layout": "Forms for slot configuration."
+      }
+    }
+  }
+}
